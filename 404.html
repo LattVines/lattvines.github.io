@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai">
+  <title>Latt's Blog</title>
+  <script>
+    // Paths are case-sensitive on GitHub Pages: send /lattsblog, /Lattsblog, etc. to /LattsBlog
+    (function () {
+      var p = location.pathname;
+      if (/^\/lattsblog(\/|$)/i.test(p)) {
+        location.replace('/LattsBlog' + p.slice(10) + location.search + location.hash);
+      } else {
+        location.replace('/LattsBlog/');
+      }
+    })();
+  </script>
+</head>
+<body><a href="/LattsBlog/">Latt's Blog</a></body>
+</html>
